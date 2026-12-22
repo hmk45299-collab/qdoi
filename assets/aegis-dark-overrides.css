@@ -1,0 +1,50 @@
+/* AEGIS DEFENSE — unified dark command interface */
+:root{
+ --primary:#91ad82;--primary-deep:#c1d6b5;--primary-glow:#9cbd8a24;
+ --navy:#8da9c7;--accent:#d7b46a;--accent-glow:#d7b46a24;
+ --bg:#080d0c;--bg-soft:#0d1513;--card:#111b18;
+ --border-subtle:#26352f;--border-strong:#3b5045;
+ --text-main:#e6eee8;--text-muted:#a0b0a5;--text-faint:#718278;
+ --gradient-hero:radial-gradient(ellipse at 50% 0%,#1b3027 0%,#0b1210 58%,#080d0c 100%);
+ --gradient-primary:linear-gradient(135deg,#526e4d,#78966a);
+ --gradient-accent:linear-gradient(135deg,#b38a42,#e2c477);
+ --shadow-card:0 8px 28px #0008, inset 0 1px #ffffff08;
+ --shadow-float:0 28px 80px #000b;
+ --transition-smooth:all .24s cubic-bezier(.2,.8,.2,1);
+ color-scheme:dark;
+}
+html,body{background:var(--bg)!important;color:var(--text-main)!important}
+body{background-image:radial-gradient(ellipse at 50% -18%,#243b2d55,transparent 55%),linear-gradient(#ffffff03 1px,transparent 1px),linear-gradient(90deg,#ffffff03 1px,transparent 1px);background-size:auto,42px 42px,42px 42px}
+::selection{background:#d7b46a55;color:#fff}
+::-webkit-scrollbar-track{background:#0b1210}::-webkit-scrollbar-thumb{background:#405348}
+.card,.folder-tile,.modal-panel{background:linear-gradient(145deg,#15211c,#101815)!important;border-color:var(--border-subtle)!important;color:var(--text-main)!important;box-shadow:var(--shadow-card)!important}
+.card:hover,.folder-tile:hover{border-color:#718c6a!important;box-shadow:0 14px 38px #0009!important;transform:translateY(-2px)}
+.btn-outline{background:#121c18!important;color:#dce8dc!important;border-color:#3a5143!important}
+.btn-outline:hover{background:#1b2a22!important;border-color:#8aa77b!important}
+.btn-primary{border-color:#8ba47b66!important}
+.field,input,select,textarea{background:#0b1310!important;color:#e5eee7!important;border-color:#35483d!important}
+.field:focus,input:focus,select:focus,textarea:focus{border-color:#9bb98b!important;box-shadow:0 0 0 3px #91ad8228!important}
+input::placeholder,textarea::placeholder{color:#718278!important}
+.bg-surface-page{background:#080d0c!important}.bg-surface-soft{background:#101a16!important}
+.bg-white,.bg-white\\/90{background:#111b18!important}
+.bg-primary-glow{background:#91ad8224!important}
+.text-ink-main,.text-primary-dark,.text-primary-main{color:#dce9dc!important}
+.text-ink-muted{color:#a0b0a5!important}.text-ink-faint{color:#718278!important}
+.border-surface-line{border-color:#26352f!important}
+.badge-green{background:#1d3024!important;color:#b8d5a9!important}
+.badge-gold{background:#392d17!important;color:#e5c77f!important}
+.badge-navy{background:#1a2a3b!important;color:#a9c5e4!important}
+.badge-grey{background:#202b26!important;color:#b4c0b7!important}
+.badge-red{background:#3a2020!important;color:#f1a6a0!important}
+.modal-overlay{background:#020605c9!important}
+.modal-panel{background:#111b18!important}
+.welcome-overlay{background:#020605d9!important}
+.welcome-panel{background:radial-gradient(120% 90% at 12% 0,#263d2c 0%,#14221a 48%,#0b1210 100%)!important}
+.plan-art{background:#101a16!important;border-color:#26352f!important}
+.folder-icon{background:#91ad8224!important;color:#c1d6b5!important}
+button,a,[role=button]{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid #d7b46a!important;outline-offset:3px}
+@media(max-width:640px){
+ .card{border-radius:14px}
+ .modal-panel{background:#111b18!important}
+}
